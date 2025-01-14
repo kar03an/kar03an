@@ -17,12 +17,12 @@
 <summary><strong> &nbsp 🔧 &nbsp Tools & Tech Stack </strong></summary>  
 <br>
 <div>
-<img src="https://skillicons.dev/icons?i=cpp,ts,tailwind,react,expressjs,mongodb,postgres,prisma,git,linux">
+<img src="https://skillicons.dev/icons?i=cpp,java,ts,tailwind,react,expressjs,mongodb,postgres,prisma,git,linux">
 </div>
 </details>
 
 
-<details>
+<details open>
 <summary><strong> &nbsp 👾 &nbsp Github Stats </strong></summary>  
 <br>
 
