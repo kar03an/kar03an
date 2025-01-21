@@ -27,8 +27,8 @@
 <br>
 
 <div>
-      <img src="https://streak-stats.demolab.com/?user=The-Phoenics&theme=dark" width="410">
-      <img src="https://github-readme-stats.vercel.app/api?username=The-Phoenics&show_icons=true&theme=dark#gh-dark-mode-only" width="388">
+      <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=The-Phoenics&theme=dark" width="410" alt="GitHub Streak" /></a>
+      <img src="https://github-readme-stats.vercel.app/api?username=The-Phoenics&show_icons=true&theme=dark#gh-dark-mode-only" width="390">
 </div>
 
 <br>
