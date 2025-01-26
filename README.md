@@ -1,6 +1,5 @@
 <!-- # Hello there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/> -->
 
-<!--
 <details open>
 <summary><strong> &nbsp 🍪 &nbsp Socials </strong></summary>  
 <div>
@@ -10,14 +9,13 @@
 <a href="https://the-phoenics.itch.io"><img src="https://img.shields.io/badge/Itch.io-%231DA1F2.svg?&style=for-the-badge&logo=itch.io&logoColor=white&color=fa5c5c"></a> &nbsp <img width="60" height="50" src="https://github.com/The-Phoenics/The-Phoenics/blob/main/img/kitty-chase-pixel.gif" />
 </div>
 </details>
--->
 
 
 <details open>
 <summary><strong> &nbsp 🔧 &nbsp Tools & Tech Stack </strong></summary>  
 <br>
 <div>
-<img src="https://skillicons.dev/icons?i=cpp,java,ts,tailwind,react,expressjs,mongodb,postgres,prisma,git,linux">
+<img src="https://skillicons.dev/icons?i=cpp,go,js,tailwind,react,expressjs,postgres,git,linux">
 </div>
 </details>
 
