@@ -13,7 +13,7 @@
 
 
 <details open>
-<summary><strong> &nbsp 🔧 &nbsp Tools & Tech Stack </strong></summary>  
+<summary><strong> &nbsp 🔧 &nbsp Tools & Technologies </strong></summary>  
 <br>
 <div>
 <img src="https://skillicons.dev/icons?i=cpp,go,ts,nextjs,expressjs,tailwind,prisma,postgres,mongodb,git,docker">
