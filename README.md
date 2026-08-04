@@ -16,7 +16,7 @@
 <summary><strong> &nbsp 🔧 &nbsp Tools & Technologies </strong></summary>  
 <br>
 <div>
-<img src="https://skillicons.dev/icons?i=cpp,ts,nextjs,expressjs,tailwind,prisma,postgres">
+<img src="https://skillicons.dev/icons?i=cpp,ts,nodejs,nextjs,expressjs,tailwind,vitest,prisma,postgres,mongodb,redis,docker,git,linux">
 </div>
 </details>
 
