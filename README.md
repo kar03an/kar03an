@@ -13,7 +13,7 @@
 
 
 <details open>
-<summary><strong> &nbsp 🔧 &nbsp Tools & Technologies </strong></summary>  
+<summary><strong> &nbsp 🔧 &nbsp Tools & Technologies </strong></summary>
 <br>
 <div>
 <img src="https://skillicons.dev/icons?i=cpp,ts,nodejs,nextjs,expressjs,tailwind,vitest,prisma,postgres,mongodb,redis,docker,git,linux">
@@ -21,23 +21,23 @@
 </details>
 
 
+<!--
 <details open>
 <summary><strong> &nbsp 👾 &nbsp Github Stats </strong></summary>  
 <br>
 
-<!-- <div>
+<div>
       <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=The-Phoenics&theme=dark" width="410" alt="GitHub Streak" /></a>
       <img src="https://github-readme-stats.vercel.app/api?username=The-Phoenics&show_icons=true&theme=dark#gh-dark-mode-only" width="390">
-</div> -->
+</div>
 
-<!-- <br> -->
-
+<br>
 
 <div>
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=kar03an&theme=react-dark" width="800">
 </div>
-
 <br>
+-->
 
 
 <!--
