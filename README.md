@@ -20,7 +20,7 @@
 <summary><strong> &nbsp 🔧 &nbsp Tools & Technologies </strong></summary>
 <br>
 <div>
-<img src="https://skillicons.dev/icons?i=cpp,ts,nodejs,nextjs,expressjs,tailwind,postgres,redis,docker">
+<img src="https://skillicons.dev/icons?i=cpp,ts,nextjs,expressjs,tailwind,postgres,redis,docker">
 </div>
 </details>
 
